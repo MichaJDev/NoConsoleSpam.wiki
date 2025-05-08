@@ -2,17 +2,17 @@
 
 This page documents the release history of NoConsoleSpam, with details about changes, improvements, and bug fixes in each version.
 
-## 1.3.0-Release (Current)
+## 1.3.0-Release (Current) (and 1.3.1)
 
 **Release Date**: May 2025
 
-**Compatibility**: Minecraft 1.21, Fabric Loader 0.15.10+
+**Compatibility**: Minecraft 1.21, Fabric Loader 0.15.10+ & Minecraft 1.20.1, Fabric Loader 0.14.22+
 
 **Changes**:
-- Updated for Minecraft 1.21
-- Upgraded to Fabric Loader 0.15.10
+- Updated for Minecraft 1.21 and 1.20.1
+- Upgraded to Fabric Loader 0.15.10 (1.14.x for 1.20.1)
 - Improved filtering performance
-- Added support for Java 21
+- Added support for Java 21 (17 for 1.20.1)
 - Enhanced filter pattern matching
 - Fixed bug with regex pattern handling
 - Improved configuration file error handling
@@ -22,13 +22,12 @@ This page documents the release history of NoConsoleSpam, with details about cha
 
 **Release Date**: January 2025
 
-**Compatibility**: Minecraft 1.20.4, Fabric Loader 0.14.24+
+**Compatibility**: Minecraft 1.20.1, Fabric Loader 0.14.22+
 
 **Changes**:
 - Added REGEX filter mode
 - Introduced saveFilteredMessages option
 - Added display notifications
-- Updated for Minecraft 1.20.4
 - Fixed UI freezing issues when filtering large volumes of messages
 - Improved error handling
 - Added more default filter patterns
@@ -37,12 +36,11 @@ This page documents the release history of NoConsoleSpam, with details about cha
 
 **Release Date**: September 2024
 
-**Compatibility**: Minecraft 1.20.2, Fabric Loader 0.14.22+
+**Compatibility**: Minecraft 1.20.1, Fabric Loader 0.14.22+
 
 **Changes**:
 - Added EXACT_MATCH filter mode
 - Implemented custom log file path
-- Updated for Minecraft 1.20.2
 - Fixed compatibility issues with other logging mods
 - Improved configuration system
 - Added more filtering options
