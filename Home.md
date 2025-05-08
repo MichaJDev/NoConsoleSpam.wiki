@@ -21,7 +21,6 @@ NoConsoleSpam is a Fabric mod for Minecraft that filters out common spam message
 - [Filtering Rules](Filtering-Rules)
 - [Frequently Asked Questions](FAQ)
 - [Troubleshooting](Troubleshooting)
-- [Contributing](Contributing)
 - [Version History](Version-History)
 
 ## License
